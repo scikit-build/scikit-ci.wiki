@@ -21,7 +21,7 @@ Source: https://github.com/jcfr/docker-travis-cli#readme
 * Then, encrypt:
 
   ```bash
-  travis-cli encrypt SECRET=123 -r org/repo
+  travis-cli encrypt --repo org/repo SECRET="123"
   ```
 
 * Finally, add a section like the following at the end of `.travis.yml` where `xxxxxxxx` corresponds to the encrypted `SECRET=123`:
