@@ -29,5 +29,7 @@ Source: https://github.com/jcfr/docker-travis-cli#readme
   ```yaml
   env:
     global:
-      secure: "xxxxxxxx"
+      - FOO=BAR
+      - secure: "xxxxxxxx"
+      - secure: "yyyyyyyy"
   ```
