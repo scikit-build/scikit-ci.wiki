@@ -8,6 +8,8 @@ Secure environment variables can be added in two ways:
 
 ## using the TravisCI cli
 
+Source: https://github.com/jcfr/docker-travis-cli#readme
+
 * First, pull the dockerized version of the CLI
 
 ```bash
