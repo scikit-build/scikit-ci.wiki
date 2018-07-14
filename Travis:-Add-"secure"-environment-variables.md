@@ -12,22 +12,22 @@ Source: https://github.com/jcfr/docker-travis-cli#readme
 
 * First, pull the dockerized version of the CLI
 
-```bash
-curl https://raw.githubusercontent.com/jcfr/docker-travis-cli/master/travis-cli.sh \
-  -o ~/bin/travis-cli && \
-chmod +x ~/bin/travis-cli
-```
+  ```bash
+  curl https://raw.githubusercontent.com/jcfr/docker-travis-cli/master/travis-cli.sh \
+    -o ~/bin/travis-cli && \
+  chmod +x ~/bin/travis-cli
+  ```
 
 * Then, encrypt:
 
-```bash
-travis-cli encrypt SECRET=123 -r org/repo
-```
+  ```bash
+  travis-cli encrypt SECRET=123 -r org/repo
+  ```
 
 * Finally, add a section like the following at the end of `.travis.yml` where `xxxxxxxx` corresponds to the encrypted `SECRET=123`:
 
-```yaml
-env:
-  global:
-    secure: "xxxxxxxx"
-```
+  ```yaml
+  env:
+    global:
+      secure: "xxxxxxxx"
+  ```
