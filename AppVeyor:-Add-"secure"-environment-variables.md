@@ -12,7 +12,7 @@ Step-by-step:
 
 ![appveyor-adding-secure-env-variable-2](https://user-images.githubusercontent.com/219043/42722033-efb0b080-8712-11e8-830c-61e2f9935138.png)
 
-* Update `appveyor.yml` adding  section like this one at the end of the file where `XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` corresponds to the encrypted value displayed in the previous step:
+* Update `appveyor.yml` adding  section like this one where `XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` corresponds to the encrypted value displayed in the previous step:
 
 ```
 environment:
