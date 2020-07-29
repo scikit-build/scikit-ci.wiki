@@ -1,0 +1,1 @@
+See https://www.appveyor.com/docs/team-setup/#setting-up-appveyor-account-for-github-organization
