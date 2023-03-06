@@ -1,3 +1,7 @@
+_:warning: This page is currently out-of-date and may contain errors but is retained for historical reference._
+
+-------
+
 Assuming you want to automatically build a project named ``hello-cpp`` belonging to an organization named ``python-packaging-tutorial``, the steps are the following:
 
 * Sign-up to CircleCI using your GitHub account

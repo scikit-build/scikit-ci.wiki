@@ -1,3 +1,7 @@
+_:warning: This page is currently out-of-date and may contain errors but is retained for historical reference._
+
+-------
+
 Secure environment variables can be added in two ways:
 * using the project settings UI
 * using the TravisCI cli

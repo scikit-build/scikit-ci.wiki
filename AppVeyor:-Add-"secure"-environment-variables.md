@@ -1,3 +1,7 @@
+_:warning: This page is currently out-of-date and may contain errors but is retained for historical reference._
+
+-------
+
 This is can be achieved in two steps:
 * encrypt the value `NAME=VALUE`
 * add result to `appveyor.yml`
